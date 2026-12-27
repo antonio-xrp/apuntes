@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "05291645566b0fb2",
+    "type": "split",
+    "children": [
+      {
+        "id": "2797c0c1e0f5c565",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "64334cd5f2b12481",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "1_supply_chain_managament_analysis/modulo_2/7 - Errores de previsión.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "7 - Errores de previsión"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "347807e1783b7c9d",
+    "type": "split",
+    "children": [
+      {
+        "id": "017b171931d34c30",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "cb9c2375b018aa5f",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "b48ff8efbc4369a2",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "byRelevance"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "2337e7f3f86f51e8",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "2b8ff4a1e67fe36b",
+    "type": "split",
+    "children": [
+      {
+        "id": "8ba8f4ab1f22c616",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d9ca48dc7a3dcb5c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "1_supply_chain_managament_analysis/modulo_2/7 - Errores de previsión.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes"
+            }
+          },
+          {
+            "id": "e24ff3b3b74735fb",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "1_supply_chain_managament_analysis/modulo_2/7 - Errores de previsión.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes"
+            }
+          },
+          {
+            "id": "1c8ab1f4976ced0f",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "3ab42e52742d80a1",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "cbf29f0e3fd46e99",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "1_supply_chain_managament_analysis/modulo_2/7 - Errores de previsión.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "cb9c2375b018aa5f",
+  "lastOpenFiles": [
+    "1_supply_chain_managament_analysis/modulo_2/1 - Análisis de la planificación de la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_2/7 - Errores de previsión.md",
+    "1_supply_chain_managament_analysis/modulo_2/2 - Los beneficios que aporta la analítica a la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_2/3 - Mi carrera como analista de la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_2/6 - Control de existencias y política de inventarios.md",
+    "1_supply_chain_managament_analysis/modulo_2/5 - Cómo controlar las existencias almacenadas.md",
+    "1_supply_chain_managament_analysis/modulo_2/Sin nombre",
+    "1_supply_chain_managament_analysis/modulo_2/4 - Componentes de la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_2/Las cinco C de un análisis eficaz de la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_1/1 - Fundamentos de la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_1c 1/5 - Inteligencia artificial en la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_1c 1/4 - Logística.md",
+    "1_supply_chain_managament_analysis/modulo_1c 1/3 - Cambios y medidas para la prevención de impactos.md",
+    "1_supply_chain_managament_analysis/modulo_1c 1/2 - El valor para el cliente.md",
+    "1_supply_chain_managament_analysis/modulo_1c 1/1 - Fundamentos de la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_1c 1",
+    "1_supply_chain_managament_analysis/modulo_1/5 - Inteligencia artificial en la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_1/4 - Logística.md",
+    "1_supply_chain_managament_analysis/modulo_1/3 - Cambios y medidas para la prevención de impactos.md",
+    "1_supply_chain_managament_analysis/modulo_1/2 - El valor para el cliente.md",
+    "Bienvenido.md",
+    "1_supply_chain_managament_analysis/modulo_2/Sin título.canvas",
+    "1_supply_chain_managament_analysis/modulo_5",
+    "1_supply_chain_managament_analysis/modulo_4",
+    "1_supply_chain_managament_analysis/modulo_3",
+    "1_supply_chain_managament_analysis/modulo_1",
+    "1_supply_chain_managament_analysis/modulo_2",
+    "4_supply_chain_software_tools",
+    "3_implementing_supply_chain_analytics",
+    "2_using_data_analysis_supply_chain"
+  ]
+}
