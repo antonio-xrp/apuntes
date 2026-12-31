@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1_supply_chain_managament_analysis/modulo_2/7 - Errores de previsión.md",
+                "file": "1_supply_chain_managament_analysis/modulo_3/8 - Herramientas habituales utilizadas en la programación.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "7 - Errores de previsión"
+              "title": "8 - Herramientas habituales utilizadas en la programación"
             }
           }
         ]
@@ -191,8 +191,19 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "cb9c2375b018aa5f",
+  "active": "64334cd5f2b12481",
   "lastOpenFiles": [
+    "1_Prosacco-Company-PSI-Plan-Template.docx",
+    "1 - Prosacco-PSI-Activity-Data 1.xlsx",
+    "1 - Prosacco-PSI-Activity-Data.xlsx",
+    "1_supply_chain_managament_analysis/modulo_3/1 - Planificación de la demanda en la cadena de suministro.md",
+    "1_supply_chain_managament_analysis/modulo_3/8 - Herramientas habituales utilizadas en la programación.md",
+    "1_supply_chain_managament_analysis/modulo_3/7 - Tendencias y retos futuros en la fabricación.md",
+    "1_supply_chain_managament_analysis/modulo_3/6 - Tipos de procesos de fabricación.md",
+    "1_supply_chain_managament_analysis/modulo_3/5 - Desafíos comunes en la programación.md",
+    "1_supply_chain_managament_analysis/modulo_3/4 - Terminología de la programación.md",
+    "1_supply_chain_managament_analysis/modulo_3/3 - Retos habituales en la planificación de la demanda.md",
+    "1_supply_chain_managament_analysis/modulo_3/2 - Términos clave en la planificación de la demanda.md",
     "1_supply_chain_managament_analysis/modulo_2/1 - Análisis de la planificación de la cadena de suministro.md",
     "1_supply_chain_managament_analysis/modulo_2/7 - Errores de previsión.md",
     "1_supply_chain_managament_analysis/modulo_2/2 - Los beneficios que aporta la analítica a la cadena de suministro.md",
@@ -212,16 +223,12 @@
     "1_supply_chain_managament_analysis/modulo_1/5 - Inteligencia artificial en la cadena de suministro.md",
     "1_supply_chain_managament_analysis/modulo_1/4 - Logística.md",
     "1_supply_chain_managament_analysis/modulo_1/3 - Cambios y medidas para la prevención de impactos.md",
-    "1_supply_chain_managament_analysis/modulo_1/2 - El valor para el cliente.md",
-    "Bienvenido.md",
     "1_supply_chain_managament_analysis/modulo_2/Sin título.canvas",
     "1_supply_chain_managament_analysis/modulo_5",
     "1_supply_chain_managament_analysis/modulo_4",
     "1_supply_chain_managament_analysis/modulo_3",
     "1_supply_chain_managament_analysis/modulo_1",
     "1_supply_chain_managament_analysis/modulo_2",
-    "4_supply_chain_software_tools",
-    "3_implementing_supply_chain_analytics",
-    "2_using_data_analysis_supply_chain"
+    "4_supply_chain_software_tools"
   ]
 }
